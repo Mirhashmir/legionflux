@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=LegionFlux
+Comment=Control supported Lenovo four-zone RGB keyboards
+Exec=/usr/bin/legionflux
+Icon=legionflux
+Terminal=false
+Categories=Utility;Settings;
